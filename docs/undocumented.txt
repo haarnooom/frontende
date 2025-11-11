@@ -1,10 +1,13 @@
 RAMReel.swift
 	public func render() -> String
 	public static func parse(string: String) -> String?
-	public let textField: TextFieldClass
+	public var textFieldDelegate: UITextFieldDelegate?
+	public func resignFirstResponder()
 	public let collectionView: UICollectionView
 	public let dataSource: DataSource
 	public var placeholder: String = ""
+	public func prepeareForViewing()
+	public func prepeareForReuse()
 TextFieldReactor.swift
 	DS: FlowDataSource,
 DataFlow.swift
@@ -23,5 +26,6 @@ CollectionViewCell.swift
 	public override init(frame: CGRect)
 RAMTextField.swift
 	override public func drawRect(rect: CGRect)
+	public override var tintColor: UIColor!
 CollectionViewWrapper.swift
 	public func processData(data: [DataType])
